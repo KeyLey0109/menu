@@ -1,21 +1,31 @@
-# shadcn/ui monorepo template
+# Restaurant Menu Web Application
 
-This is a Next.js monorepo template with shadcn/ui.
+A premium, luxury restaurant menu implementation built with Next.js, Tailwind CSS v4, and Shadcn UI.
 
-## Adding components
+## Features
+- **70+ Menu Items**: Organized by Starters, Main Courses, Sides, Desserts, and Drinks.
+- **Luxury Aesthetic**: Typography-led design using Cormorant Garamond for a fine-dining feel.
+- **Scroll-Spy Navigation**: Sidebar navigation that stays in sync with your scroll position.
+- **Fully Responsive**: Optimized for desktop, tablet, and mobile views.
+- **Dynamic Imagery**: Automated Unsplash food photography for all items.
 
-To add components to your app, run the following command at the root of your `web` app:
+## Tech Stack
+- **Framework**: Next.js 15+ (App Router)
+- **Styling**: Tailwind CSS v4
+- **Components**: Workspace-based UI library with Radix UI
+- **Icons**: Lucide React
 
-```bash
-pnpm dlx shadcn@latest add button -c apps/web
-```
+## Getting Started
 
-This will place the ui components in the `packages/ui/src/components` directory.
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   pnpm install
+   ```
+3. Run the development server:
+   ```bash
+   pnpm dev
+   ```
 
-## Using components
-
-To use the components in your app, import them from the `ui` package.
-
-```tsx
-import { Button } from "@workspace/ui/components/button";
-```
+## Design
+The UI was initially prototyped using Pencil API to ensure a high-conversion, premium visual experience.
